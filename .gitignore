@@ -1,0 +1,9 @@
+/.tools/
+/.cache/
+/.data/
+/.backups/
+/bin/
+/dist/
+.env
+.env.*
+!.env.example
